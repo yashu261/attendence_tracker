@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Attendance Tracker</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Attendance Tracker</h1>
+      <p>Quick check-in / check-out for students or employees</p>
+    </header>
+
+    <section class="form">
+      <input id="name" placeholder="Enter name" />
+      <input id="note" placeholder="Optional note" />
+      <div class="buttons">
+        <button id="checkin">Check In (Present)</button>
+        <button id="checkout">Check Out (Absent)</button>
+      </div>
+      <div id="message" class="message" aria-live="polite"></div>
+    </section>
+
+    <section>
+      <h2>Recent Records</h2>
+      <table id="records">
+        <thead><tr><th>Time</th><th>Name</th><th>Status</th><th>Note</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
